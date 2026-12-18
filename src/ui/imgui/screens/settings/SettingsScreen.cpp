@@ -771,12 +771,6 @@ namespace SettingsScreen {
             toggle(
                     "settings#systemProxy", [] { return ProxyHttp::enabled(); },
                     [](bool on) { ProxyHttp::setEnabled(on); }, y, blocked);
-            y += Page::ROW_H;
-
-            Page::label("使用 gh CLI 登录凭据检查更新", y);
-            toggle(
-                    "settings#githubUpdaterCredentials", [] { return Updater::useGitHubCliCredentials(); },
-                    [](bool on) { Updater::setUseGitHubCliCredentials(on); }, y, blocked);
         }
 
         void dataRows(float y, bool blocked) {
@@ -799,7 +793,7 @@ namespace SettingsScreen {
         }
 
         void generalSection(bool covered) {
-            std::vector<Group> groups = {{"声音和网络", 3, appRows}, {"数据", 1, dataRows}};
+            std::vector<Group> groups = {{"声音和网络", 2, appRows}, {"数据", 1, dataRows}};
             if (Appearance::traySupported()) {
                 groups.insert(groups.begin(), {"窗口", 1, closeRows});
             }

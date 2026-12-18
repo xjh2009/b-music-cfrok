@@ -1,15 +1,11 @@
 #pragma once
 
-#include <cstdint>
 #include <functional>
 #include <cstdint>
 #include <stop_token>
 #include <string>
 
 namespace Updater {
-
-    bool useGitHubCliCredentials();
-    void setUseGitHubCliCredentials(bool enabled);
 
     struct CheckResult {
         bool newer = false;
