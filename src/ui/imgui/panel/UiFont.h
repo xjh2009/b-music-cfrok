@@ -19,7 +19,7 @@ namespace UiFont {
     constexpr int DIGITS = 6;
     constexpr int STRONG = 7;
     constexpr int FALLBACK = 8;
-    constexpr int MAX_FALLBACKS = 12;
+    constexpr int MAX_FALLBACKS = 40;
     constexpr int STRONG_FALLBACK = FALLBACK + MAX_FALLBACKS;
     constexpr int MAX_STRONG_FALLBACKS = 6;
     constexpr int SERIF = STRONG_FALLBACK + MAX_STRONG_FALLBACKS;
